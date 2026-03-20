@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>সালামি উৎসব 💛 — Asif Saiman-এর ঈদ ২০২৬</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Hind+Siliguri:wght@300;400;500;600;700&family=Josefin+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --gold:#7C3AED;--gold-l:#A78BFA;--gold-pale:#F5F3FF;
+  --teal:#1E1B4B;--teal-m:#3730A3;--teal-l:#4F46E5;
+  --cream:#FAFAF9;
+  --text:#1A1035;--mid:#4C4570;
+  --pink:#F43F5E;--pink-l:#FB7185;--pink-pale:#FFF1F2;
+  --white:#FFFFFF;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Hind Siliguri',sans-serif;background:var(--cream);color:var(--text);overflow-x:hidden;cursor:none;}
+
+/* CURSOR */
+.cur{width:12px;height:12px;background:var(--gold-l);border-radius:50%;position:fixed;top:0;left:0;pointer-events:none;z-index:9999;mix-blend-mode:multiply;}
+.cur-r{width:36px;height:36px;border:2px solid var(--gold);border-radius:50%;position:fixed;top:0;left:0;pointer-events:none;z-index:9998;opacity:.4;transition:transform .32s cubic-bezier(.25,1,.5,1);}
+
+#bgC{position:fixed;inset:0;z-index:0;pointer-events:none;}
+
+/* ── HERO ── */
+.hero{min-height:100vh;background:linear-gradient(155deg,#0D0221 0%,#1E1B4B 55%,#12001E 100%);position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;z-index:1;}
+.hero-noise{position:absolute;inset:0;opacity:.025;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-size:180px;}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(124,58,237,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(124,58,237,.05) 1px,transparent 1px);background-size:55px 55px;mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,black,transparent);}
+.blob{position:absolute;border-radius:50%;filter:blur(90px);animation:blobF 14s ease-in-out infinite;}
+.b1{width:480px;height:480px;background:radial-gradient(circle,rgba(124,58,237,.22),transparent 70%);top:-80px;left:-80px;}
+.b2{width:550px;height:550px;background:radial-gradient(circle,rgba(244,63,94,.15),transparent 70%);bottom:-100px;right:-60px;animation-delay:5s;}
+.b3{width:280px;height:280px;background:radial-gradient(circle,rgba(167,139,250,.12),transparent 70%);top:45%;left:58%;animation-delay:9s;}
+@keyframes blobF{0%,100%{transform:translate(0,0) scale(1);}50%{transform:translate(25px,18px) scale(1.07);}}
+.hring{position:absolute;border-radius:50%;border:1px solid rgba(124,58,237,.18);top:50%;left:50%;transform:translate(-50%,-50%);animation:rp 7s ease-in-out infinite;}
+.hring:nth-child(1){width:580px;height:580px;}
+.hring:nth-child(2){width:820px;height:820px;animation-delay:2.3s;border-color:rgba(201,150,58,.08);}
+.hring:nth-child(3){width:1060px;height:1060px;animation-delay:4.6s;border-color:rgba(201,150,58,.05);}
+@keyframes rp{0%,100%{transform:translate(-50%,-50%) scale(1);opacity:.5;}50%{transform:translate(-50%,-50%) scale(1.05);opacity:1;}}
+
+.hero-content{position:relative;z-index:2;text-align:center;padding:2rem 1.5rem;animation:hIn 1.4s cubic-bezier(.22,1,.36,1) forwards;}
+@keyframes hIn{from{opacity:0;transform:translateY(40px);}to{opacity:1;transform:translateY(0);}}
+
+.eyebrow{display:inline-flex;align-items:center;gap:.6rem;background:rgba(124,58,237,.12);border:1px solid rgba(124,58,237,.35);border-radius:2rem;padding:.45rem 1.4rem;margin-bottom:2.2rem;animation:eyeGlow 3.5s ease-in-out infinite;}
+@keyframes eyeGlow{0%,100%{box-shadow:0 0 0 rgba(124,58,237,0);}50%{box-shadow:0 0 24px rgba(124,58,237,.3);}}
+.ey-dot{width:5px;height:5px;background:var(--gold-l);border-radius:50%;animation:dotP 1.6s ease-in-out infinite;}
+@keyframes dotP{0%,100%{transform:scale(1);}50%{transform:scale(1.7);}}
+.ey-txt{font-family:'Josefin Sans',sans-serif;font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-l);}
+
+.hero-arabic{font-size:clamp(.85rem,2vw,1.1rem);color:rgba(201,150,58,.6);letter-spacing:.08em;margin-bottom:1.8rem;}
+
+.title-stack{display:flex;flex-direction:column;align-items:center;gap:.4rem;margin-bottom:1.6rem;}
+.t-pre{font-family:'Playfair Display',serif;font-size:clamp(1.6rem,5vw,3rem);font-weight:400;font-style:italic;color:rgba(255,255,255,.65);letter-spacing:.05em;line-height:1;}
+.t-main{font-family:'Playfair Display',serif;font-size:clamp(3.5rem,11vw,7rem);font-weight:900;line-height:.95;color:var(--white);animation:bigGlow 4s ease-in-out infinite;display:block;}
+.t-main em{color:var(--gold-l);font-style:italic;}
+@keyframes bigGlow{0%,100%{text-shadow:0 0 60px rgba(124,58,237,.25);}50%{text-shadow:0 0 100px rgba(167,139,250,.6),0 6px 30px rgba(0,0,0,.4);}}
+.t-divider{display:flex;align-items:center;gap:1rem;width:min(240px,60%);}
+.t-line{flex:1;height:1px;background:linear-gradient(to right,transparent,rgba(201,150,58,.45),transparent);}
+.t-star{color:var(--gold-l);font-size:.9rem;}
+
+.hero-tagline{font-size:clamp(.9rem,2vw,1.15rem);color:rgba(255,255,255,.6);margin:0 auto 2.4rem;line-height:1.8;max-width:480px;}
+
+.hero-card{display:inline-flex;align-items:center;gap:1.2rem;background:rgba(255,255,255,.06);backdrop-filter:blur(16px);border:1px solid rgba(201,150,58,.22);border-radius:1rem;padding:1.1rem 2rem;margin-bottom:2.5rem;}
+.hc-div{width:1px;height:32px;background:rgba(201,150,58,.3);}
+.hc-lbl{font-family:'Josefin Sans',sans-serif;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(201,150,58,.7);}
+.hc-val{font-family:'Playfair Display',serif;font-size:1.35rem;color:var(--white);font-weight:700;margin-top:.1rem;}
+
+.hero-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;}
+.btn-g{background:linear-gradient(135deg,var(--gold),var(--gold-l));color:#fff;font-family:'Hind Siliguri',sans-serif;font-weight:700;font-size:.95rem;padding:.85rem 2.2rem;border-radius:3rem;border:none;cursor:pointer;text-decoration:none;display:inline-block;transition:all .3s;box-shadow:0 8px 30px rgba(124,58,237,.4);}
+.btn-g:hover{transform:translateY(-3px);box-shadow:0 14px 40px rgba(124,58,237,.55);}
+.btn-o{background:rgba(255,255,255,.05);color:rgba(255,255,255,.85);font-family:'Hind Siliguri',sans-serif;font-weight:600;font-size:.95rem;padding:.85rem 2.2rem;border-radius:3rem;border:1px solid rgba(255,255,255,.18);cursor:pointer;text-decoration:none;display:inline-block;transition:all .3s;backdrop-filter:blur(8px);}
+.btn-o:hover{background:rgba(255,255,255,.1);transform:translateY(-3px);}
+
+.hero-scroll{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:.4rem;animation:scrollB 2.2s ease-in-out infinite;}
+.sc-txt{font-family:'Josefin Sans',sans-serif;font-size:.58rem;letter-spacing:.25em;text-transform:uppercase;color:rgba(255,255,255,.3);}
+.sc-ln{width:1px;height:40px;background:linear-gradient(to bottom,transparent,rgba(201,150,58,.6));}
+@keyframes scrollB{0%,100%{transform:translateX(-50%) translateY(0);}50%{transform:translateX(-50%) translateY(7px);}}
+
+/* TICKER */
+.ticker{background:linear-gradient(90deg,#7C3AED,#A78BFA,#7C3AED);padding:.65rem 0;overflow:hidden;position:relative;z-index:2;}
+.tick-track{display:flex;gap:3rem;animation:tickMove 22s linear infinite;white-space:nowrap;}
+.tick-item{font-family:'Josefin Sans',sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#FFFFFF;flex-shrink:0;}
+@keyframes tickMove{0%{transform:translateX(0);}100%{transform:translateX(-50%);}}
+
+/* SECTIONS */
+.sec{padding:5.5rem 1.5rem;position:relative;z-index:1;}
+.wrap{max-width:860px;margin:0 auto;}
+.s-eye{text-align:center;font-family:'Josefin Sans',sans-serif;font-size:.68rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:.7rem;}
+.s-ttl{text-align:center;font-family:'Playfair Display',serif;font-size:clamp(1.9rem,5.5vw,3rem);color:var(--teal);margin-bottom:3.5rem;line-height:1.2;}
+.s-ttl em{color:var(--gold);font-style:italic;}
+
+/* LIVE PILL */
+.live-pill{display:flex;align-items:center;gap:.5rem;background:#ECFDF5;border:1px solid #86EFAC;border-radius:2rem;padding:.38rem 1.1rem;width:fit-content;margin:0 auto 2.2rem;}
+.live-dot{width:7px;height:7px;background:#22C55E;border-radius:50%;animation:livePulse 1.6s ease-in-out infinite;}
+@keyframes livePulse{0%{box-shadow:0 0 0 0 rgba(34,197,94,.6);}70%{box-shadow:0 0 0 10px rgba(34,197,94,0);}100%{box-shadow:0 0 0 0 rgba(34,197,94,0);}}
+.live-txt{font-family:'Josefin Sans',sans-serif;font-size:.68rem;color:#16A34A;font-weight:700;letter-spacing:.14em;text-transform:uppercase;}
+
+/* STATS */
+.stats-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-bottom:2.5rem;}
+.stat-c{background:var(--white);border-radius:1.4rem;padding:1.9rem 1rem;text-align:center;box-shadow:0 2px 20px rgba(0,0,0,.05);border:1.5px solid rgba(201,150,58,.1);transition:transform .3s,box-shadow .3s;position:relative;overflow:hidden;}
+.stat-c::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold),var(--gold-l));}
+.stat-c:hover{transform:translateY(-5px);box-shadow:0 12px 40px rgba(124,58,237,.2);}
+.sv{font-family:'Playfair Display',serif;font-size:2.1rem;font-weight:900;color:var(--teal);display:block;line-height:1;}
+.su{font-family:'Josefin Sans',sans-serif;font-size:.68rem;color:var(--gold);font-weight:700;letter-spacing:.12em;text-transform:uppercase;display:block;margin-top:.3rem;}
+.sl{font-size:.78rem;color:var(--mid);margin-top:.4rem;}
+
+/* PROGRESS */
+.prog-c{background:var(--white);border-radius:1.6rem;padding:2.5rem;box-shadow:0 4px 30px rgba(0,0,0,.07);border:1.5px solid rgba(201,150,58,.1);margin-bottom:1.8rem;position:relative;overflow:hidden;}
+.prog-c::after{content:'';position:absolute;top:-50px;right:-50px;width:180px;height:180px;background:radial-gradient(circle,rgba(124,58,237,.07),transparent 70%);pointer-events:none;}
+.prog-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1.3rem;}
+.prog-lbl{font-size:.88rem;color:var(--mid);font-weight:500;}
+.prog-pct{font-family:'Playfair Display',serif;font-size:2.5rem;color:var(--teal);font-weight:900;}
+.prog-bg{height:18px;background:#EEE8D8;border-radius:9px;overflow:visible;margin-bottom:1.1rem;position:relative;}
+.prog-fill{height:100%;border-radius:9px;background:linear-gradient(90deg,#1E1B4B,#4F46E5 50%,#7C3AED);background-size:200% 100%;width:0%;transition:width 1.6s cubic-bezier(.22,1,.36,1);animation:shimmer 3s linear infinite;position:relative;}
+.prog-fill::after{content:'⭐';position:absolute;right:-14px;top:50%;transform:translateY(-50%);font-size:1rem;filter:drop-shadow(0 0 8px var(--gold-l));}
+@keyframes shimmer{0%{background-position:200% 0;}100%{background-position:-200% 0;}}
+.prog-foot{display:flex;justify-content:space-between;font-size:.8rem;color:var(--mid);}
+.prog-foot strong{color:var(--teal);font-family:'Playfair Display',serif;font-size:1rem;}
+
+/* DONORS */
+.donors-c{background:var(--white);border-radius:1.6rem;padding:2rem;box-shadow:0 4px 20px rgba(0,0,0,.06);border:1.5px solid rgba(201,150,58,.1);}
+.donors-hd{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.4rem;}
+.donors-hd h3{font-family:'Playfair Display',serif;font-size:1.25rem;color:var(--teal);}
+.donors-badge{background:var(--gold-pale);border:1px solid rgba(201,150,58,.3);border-radius:2rem;padding:.25rem .9rem;font-family:'Josefin Sans',sans-serif;font-size:.65rem;color:var(--gold);font-weight:700;letter-spacing:.1em;text-transform:uppercase;}
+.donors-list{display:flex;flex-direction:column;gap:.65rem;max-height:360px;overflow-y:auto;padding-right:.3rem;}
+.donors-list::-webkit-scrollbar{width:3px;}
+.donors-list::-webkit-scrollbar-thumb{background:var(--gold);border-radius:4px;}
+.d-row{display:flex;align-items:flex-start;gap:.9rem;padding:.9rem 1rem;border-radius:1rem;background:var(--gold-pale);border:1px solid rgba(201,150,58,.12);transition:all .22s;}
+.d-row:hover{background:#EDE9FE;transform:translateX(5px);}
+.d-av{width:36px;height:36px;min-width:36px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--teal-l));display:flex;align-items:center;justify-content:center;color:var(--white);font-family:'Playfair Display',serif;font-size:.95rem;font-weight:700;}
+.d-body{flex:1;min-width:0;}
+.d-name{font-size:.92rem;font-weight:700;color:var(--teal);}
+.d-date{font-size:.68rem;color:var(--mid);margin-top:.1rem;}
+.d-msg{font-size:.82rem;color:var(--text);margin-top:.4rem;line-height:1.65;word-break:break-word;background:rgba(255,255,255,.7);border-radius:.55rem;padding:.45rem .7rem;border-left:3px solid var(--gold);}
+.d-amt{font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:900;color:var(--gold);white-space:nowrap;flex-shrink:0;padding-top:.1rem;}
+.d-empty{text-align:center;color:var(--mid);font-size:.88rem;padding:2.2rem 1rem;line-height:2.3;}
+.d-load{animation:pls 1.4s ease-in-out infinite;}
+@keyframes pls{0%,100%{opacity:.35;}50%{opacity:1;}}
+
+/* STATUS banner */
+.status-bar{display:flex;align-items:center;justify-content:center;gap:.5rem;margin-top:1rem;font-size:.72rem;color:var(--mid);font-family:'Josefin Sans',sans-serif;letter-spacing:.08em;}
+.status-dot{width:6px;height:6px;border-radius:50%;background:#94A3B8;flex-shrink:0;}
+.status-dot.ok{background:#22C55E;}
+.status-dot.err{background:#EF4444;}
+
+/* NOTES MARQUEE */
+.notes-sec{background:linear-gradient(145deg,#0D0221,#1E1B4B 50%,#0D0221);padding:4.5rem 0;overflow:hidden;position:relative;z-index:1;}
+.notes-sec .s-ttl{color:var(--white);padding:0 1.5rem;margin-bottom:2.5rem;}
+.notes-sec em{color:var(--gold-l);}
+.mq-wrap{overflow:hidden;position:relative;}
+.mq-wrap::before,.mq-wrap::after{content:'';position:absolute;top:0;bottom:0;width:120px;z-index:2;}
+.mq-wrap::before{left:0;background:linear-gradient(to right,#1E1B4B,transparent);}
+.mq-wrap::after{right:0;background:linear-gradient(to left,#1E1B4B,transparent);}
+.mq-track{display:flex;gap:1.4rem;animation:mqS 40s linear infinite;padding:0 1.4rem;}
+.mq-track:hover{animation-play-state:paused;}
+@keyframes mqS{0%{transform:translateX(0);}100%{transform:translateX(-50%);}}
+.note-c{background:rgba(255,255,255,.05);border:1px solid rgba(201,150,58,.18);border-radius:1.3rem;padding:1.9rem 1.8rem;min-width:270px;max-width:270px;flex-shrink:0;backdrop-filter:blur(10px);transition:all .3s;cursor:default;position:relative;overflow:hidden;}
+.note-c::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:0;transition:opacity .3s;}
+.note-c:hover{background:rgba(201,150,58,.12);transform:translateY(-4px);}
+.note-c:hover::before{opacity:1;}
+.ne{font-size:2rem;display:block;margin-bottom:.8rem;line-height:1;}
+.nt{font-size:.9rem;color:rgba(255,255,255,.82);line-height:1.75;font-style:italic;}
+.na{font-family:'Josefin Sans',sans-serif;font-size:.62rem;color:var(--gold-l);margin-top:.9rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;}
+
+/* AMOUNTS */
+.amt-sec{background:#F5F3FF;}
+.amt-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin-bottom:2rem;}
+.amt-btn{background:var(--white);border:2px solid rgba(201,150,58,.18);border-radius:1.2rem;padding:1.6rem .5rem;text-align:center;cursor:pointer;transition:all .28s;position:relative;overflow:hidden;user-select:none;}
+.amt-btn::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,var(--teal),var(--teal-l));opacity:0;transition:opacity .28s;}
+.amt-btn:hover::before,.amt-btn.active::before{opacity:1;}
+.amt-btn:hover .av,.amt-btn.active .av{color:var(--white);}
+.amt-btn:hover .al,.amt-btn.active .al{color:rgba(255,255,255,.75);}
+.amt-btn:hover{transform:translateY(-4px);box-shadow:0 14px 35px rgba(13,79,79,.22);border-color:var(--teal);}
+.amt-btn.active{transform:translateY(-4px);box-shadow:0 14px 35px rgba(13,79,79,.3);}
+.av{font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:900;color:var(--teal);position:relative;z-index:1;transition:color .28s;}
+.al{font-size:.7rem;color:var(--mid);letter-spacing:.04em;position:relative;z-index:1;transition:color .28s;margin-top:.25rem;line-height:1.4;}
+.amt-pop{position:absolute;top:.5rem;right:.5rem;background:var(--gold);color:#fff;font-family:'Josefin Sans',sans-serif;font-size:.52rem;font-weight:700;padding:.12rem .45rem;border-radius:1rem;text-transform:uppercase;letter-spacing:.08em;z-index:2;}
+
+/* PAYMENT */
+.pay-sec{background:linear-gradient(155deg,#0D0221 0%,#1E1B4B 60%,#120010 100%);padding:5.5rem 1.5rem;position:relative;overflow:hidden;z-index:1;}
+.pay-sec::before{content:'';position:absolute;inset:0;background-image:radial-gradient(circle at 20% 50%,rgba(124,58,237,.12),transparent 50%),radial-gradient(circle at 80% 20%,rgba(244,63,94,.1),transparent 45%);}
+.pay-sec .s-ttl{color:var(--white);}
+.pay-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:2.5rem;align-items:start;}
+.qr-c{background:var(--white);border-radius:1.8rem;padding:2.5rem 2rem;text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.35);position:relative;overflow:hidden;}
+.qr-c::before{content:'';position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,#7C3AED,#A78BFA,#F43F5E);}
+.bk-row{display:flex;align-items:center;justify-content:center;gap:.6rem;margin-bottom:1.3rem;}
+.bk-ico{width:28px;height:28px;}
+.bk-txt{font-size:1.5rem;font-weight:800;color:#7C3AED;font-family:'Josefin Sans',sans-serif;}
+.num-row{display:flex;align-items:center;justify-content:center;gap:.5rem;margin-bottom:.8rem;flex-wrap:wrap;}
+.bk-num{font-family:'Josefin Sans',sans-serif;font-size:1.3rem;color:var(--teal);letter-spacing:.12em;font-weight:700;background:var(--gold-pale);border:1.5px solid rgba(201,150,58,.3);border-radius:.7rem;padding:.55rem 1.2rem;cursor:pointer;transition:all .22s;}
+.bk-num:hover{background:var(--gold);color:var(--white);}
+.copy-btn{background:none;border:1.5px solid rgba(201,150,58,.4);color:var(--gold);font-size:.75rem;padding:.35rem .9rem;border-radius:1.5rem;cursor:pointer;transition:all .22s;font-family:'Hind Siliguri',sans-serif;font-weight:600;}
+.copy-btn:hover{background:var(--gold);color:var(--teal);}
+.send-tag{display:inline-block;background:#F5F3FF;border:1.5px solid rgba(124,58,237,.3);border-radius:.6rem;padding:.3rem .9rem;font-size:.72rem;color:#7C3AED;font-weight:700;font-family:'Josefin Sans',sans-serif;letter-spacing:.06em;margin-top:.5rem;}
+.qr-hint{font-size:.76rem;color:var(--mid);line-height:1.7;margin-top:.9rem;}
+.pay-info{color:var(--white);}
+.pay-info h3{font-family:'Playfair Display',serif;font-size:1.85rem;margin-bottom:1.4rem;color:var(--gold-l);line-height:1.25;}
+.steps{list-style:none;display:flex;flex-direction:column;gap:.95rem;}
+.step{display:flex;align-items:flex-start;gap:1rem;background:rgba(255,255,255,.05);border:1px solid rgba(201,150,58,.14);border-radius:.9rem;padding:1.1rem 1.2rem;transition:all .3s;}
+.step:hover{background:rgba(201,150,58,.1);transform:translateX(5px);}
+.sn{width:30px;height:30px;min-width:30px;background:linear-gradient(135deg,var(--gold),var(--gold-l));border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Josefin Sans',sans-serif;font-size:.75rem;font-weight:700;color:#fff;}
+.st{font-size:.9rem;color:rgba(255,255,255,.82);line-height:1.5;}
+.st strong{color:var(--gold-l);}
+
+/* FOOTER */
+footer{background:#0D0221;color:rgba(255,255,255,.4);text-align:center;padding:2.5rem 1.5rem;font-size:.8rem;position:relative;z-index:1;}
+footer strong{color:var(--gold-l);}
+.ft-logo{font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--white);margin-bottom:.6rem;font-style:italic;}
+.ft-logo span{color:var(--gold-l);}
+
+/* TOAST */
+.toast{position:fixed;bottom:2rem;left:50%;transform:translateX(-50%) translateY(120px);background:var(--teal);color:var(--white);padding:.9rem 2rem;border-radius:2.5rem;font-size:.88rem;border-left:4px solid var(--gold);box-shadow:0 10px 35px rgba(0,0,0,.35);z-index:9990;transition:transform .45s cubic-bezier(.22,1,.36,1);white-space:nowrap;}
+.toast.show{transform:translateX(-50%) translateY(0);}
+
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .75s ease,transform .75s ease;}
+.reveal.vis{opacity:1;transform:translateY(0);}
+
+@media(max-width:640px){
+  .stats-row{gap:.7rem;}
+  .stat-c{padding:1.2rem .5rem;}
+  .sv{font-size:1.5rem;}
+  .pay-grid{grid-template-columns:1fr;}
+  .amt-grid{grid-template-columns:repeat(3,1fr);}
+  .hring{display:none;}
+  .hero-btns{flex-direction:column;align-items:center;}
+  .t-main{font-size:clamp(3rem,13vw,5.5rem);}
+}
+</style>
+</head>
+<body>
+
+<div class="cur" id="cur"></div>
+<div class="cur-r" id="curR"></div>
+<canvas id="bgC"></canvas>
+<div class="toast" id="toast"></div>
+
+<!-- ══ HERO ══ -->
+<section class="hero">
+  <div class="hero-noise"></div>
+  <div class="hero-grid"></div>
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="blob b3"></div>
+  <div class="hring"></div>
+  <div class="hring"></div>
+  <div class="hring"></div>
+
+  <div class="hero-content">
+    <div class="eyebrow">
+      <div class="ey-dot"></div>
+      <span class="ey-txt">ঈদ মোবারক ✦ ঈদুল ফিতর ২০২৬ ✦ সালামি উৎসব</span>
+      <div class="ey-dot"></div>
+    </div>
+
+    <div class="hero-arabic">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</div>
+
+    <div class="title-stack">
+      <span class="t-pre">আমার</span>
+      <div class="t-divider"><div class="t-line"></div><span class="t-star">✦</span><div class="t-line"></div></div>
+      <span class="t-main">সালামি <em>উৎসব</em></span>
+    </div>
+
+    <p class="hero-tagline">
+      আপনার একটু ভালোবাসায় আমার ঈদ হয়ে উঠুক<br>জীবনের সেরা ঈদ ✨
+    </p>
+
+    <div class="hero-card">
+      <div>
+        <div class="hc-lbl">প্রাপক</div>
+        <div class="hc-val">Asif Saiman</div>
+      </div>
+      <div class="hc-div"></div>
+      <div>
+        <div class="hc-lbl">লক্ষ্যমাত্রা</div>
+        <div class="hc-val">৳ ৭,০০০</div>
+      </div>
+    </div>
+
+    <div class="hero-btns">
+      <a href="#payment" class="btn-g">💛 সালামি পাঠান</a>
+      <a href="#progress" class="btn-o">📊 অগ্রগতি দেখুন</a>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <span class="sc-txt">নিচে দেখুন</span>
+    <div class="sc-ln"></div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker" aria-hidden="true">
+  <div class="tick-track">
+    <span class="tick-item">✦ ঈদ মোবারক</span>
+    <span class="tick-item">✦ সালামি উৎসব</span>
+    <span class="tick-item">✦ ঈদুল ফিতর ২০২৬</span>
+    <span class="tick-item">✦ ভালোবাসা ভাগ করুন</span>
+    <span class="tick-item">✦ bKash: 01874496693</span>
+    <span class="tick-item">✦ Asif Saiman-এর জন্য সালামি</span>
+    <span class="tick-item">✦ ঈদ মোবারক</span>
+    <span class="tick-item">✦ সালামি উৎসব</span>
+    <span class="tick-item">✦ ঈদুল ফিতর ২০২৬</span>
+    <span class="tick-item">✦ ভালোবাসা ভাগ করুন</span>
+    <span class="tick-item">✦ bKash: 01874496693</span>
+    <span class="tick-item">✦ Asif Saiman-এর জন্য সালামি</span>
+  </div>
+</div>
+
+<!-- ══ PROGRESS ══ -->
+<section class="sec" id="progress">
+  <div class="wrap">
+    <p class="s-eye reveal">লক্ষ্যমাত্রা</p>
+    <h2 class="s-ttl reveal">আমার <em>সালামির স্বপ্ন</em></h2>
+
+    <div class="live-pill">
+      <div class="live-dot"></div>
+      <span class="live-txt">লাইভ আপডেট চলছে</span>
+    </div>
+
+    <div class="stats-row">
+      <div class="stat-c reveal">
+        <span class="sv" id="statRaised">৳…</span>
+        <span class="su">BDT সংগৃহীত</span>
+        <div class="sl">এখন পর্যন্ত</div>
+      </div>
+      <div class="stat-c reveal">
+        <span class="sv">৳৭,০০০</span>
+        <span class="su">BDT লক্ষ্য</span>
+        <div class="sl">লক্ষ্যমাত্রা</div>
+      </div>
+      <div class="stat-c reveal">
+        <span class="sv" id="statDonors">…</span>
+        <span class="su">জন</span>
+        <div class="sl">শুভাকাঙ্ক্ষী</div>
+      </div>
+    </div>
+
+    <div class="prog-c reveal">
+      <div class="prog-head">
+        <span class="prog-lbl">মোট অগ্রগতি</span>
+        <span class="prog-pct" id="progPct">০%</span>
+      </div>
+      <div class="prog-bg">
+        <div class="prog-fill" id="progFill"></div>
+      </div>
+      <div class="prog-foot">
+        <span>৳০</span>
+        <strong id="progRaisedFoot">হিসাব আনা হচ্ছে…</strong>
+        <span>৳৭,০০০</span>
+      </div>
+    </div>
+
+    <div class="donors-c reveal">
+      <div class="donors-hd">
+        <h3>💝 যারা সালামি দিয়েছেন</h3>
+        <span class="donors-badge" id="donorsBadge">লাইভ</span>
+      </div>
+      <div class="donors-list" id="donorsList">
+        <div class="d-empty d-load">তথ্য আনা হচ্ছে… ⏳</div>
+      </div>
+      <div class="status-bar">
+        <div class="status-dot" id="statusDot"></div>
+        <span id="statusTxt">সংযোগ হচ্ছে…</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ NOTES ══ -->
+<section class="notes-sec">
+  <p class="s-eye" style="color:var(--gold-l);padding:0 1.5rem;margin-bottom:.8rem;">💌 শুভেচ্ছাবার্তা</p>
+  <h2 class="s-ttl">ভালোবাসার <em>কথামালা</em></h2>
+  <div class="mq-wrap">
+    <div class="mq-track">
+      <div class="note-c"><span class="ne">🌙</span><p class="nt">"ঈদের চাঁদের মতো আপনিও উজ্জ্বল হন — প্রতিটি মুহূর্ত হোক আলোয় ভরা।"</p><div class="na">— আন্তরিক শুভেচ্ছায়</div></div>
+      <div class="note-c"><span class="ne">🤲</span><p class="nt">"আল্লাহ আপনার জীবনে অসংখ্য বরকত দিন — আপনার হাসি যেন কখনো না মেলায়।"</p><div class="na">— দোয়া রইল</div></div>
+      <div class="note-c"><span class="ne">🌹</span><p class="nt">"সালামি শুধু টাকা নয় — এর সাথে রয়েছে হৃদয়ের উষ্ণ আলিঙ্গন ও আশীর্বাদ।"</p><div class="na">— আপনার জন্য</div></div>
+      <div class="note-c"><span class="ne">⭐</span><p class="nt">"আপনি যেদিকে তাকান সেদিকে সাফল্য আসুক — ঈদের এই দিনে এটাই একমাত্র চাওয়া।"</p><div class="na">— শুভকামনায়</div></div>
+      <div class="note-c"><span class="ne">🎊</span><p class="nt">"ঈদ মানে আনন্দ, ঈদ মানে ভাগাভাগি — এই মুহূর্ত আপনার সাথে ভাগ করতে পেরে খুশি।"</p><div class="na">— ভালোবাসায়</div></div>
+      <div class="note-c"><span class="ne">💛</span><p class="nt">"আপনি যা চান তাই পান, যেখানে যান সুখ ও শান্তি পান — এই ঈদে এটাই কামনা।"</p><div class="na">— প্রার্থনায়</div></div>
+      <div class="note-c"><span class="ne">🦋</span><p class="nt">"জীবনটা আপনার জন্য ফুলের মতো সুন্দর হোক — সালামিটা রইলো মিষ্টি স্মৃতি হয়ে।"</p><div class="na">— আন্তরিকভাবে</div></div>
+      <div class="note-c"><span class="ne">🌟</span><p class="nt">"ঈদের নতুন জামার মতো জীবনেও প্রতিদিন হোক তাজা সূচনা — এগিয়ে যান নির্ভয়ে।"</p><div class="na">— মনের গভীর থেকে</div></div>
+      <div class="note-c"><span class="ne">🎁</span><p class="nt">"ছোট্ট এই সালামিতে রয়েছে অনেক বড় ভালোবাসা — গ্রহণ করুন মনের আনন্দে।"</p><div class="na">— উপহার রইল</div></div>
+      <div class="note-c"><span class="ne">🕌</span><p class="nt">"এই পবিত্র ঈদুল ফিতরে আপনার ও পরিবারের জন্য রইলো হৃদয়ের গভীর দোয়া।"</p><div class="na">— ঈদ মোবারক</div></div>
+      <!-- duplicate for infinite scroll -->
+      <div class="note-c"><span class="ne">🌙</span><p class="nt">"ঈদের চাঁদের মতো আপনিও উজ্জ্বল হন — প্রতিটি মুহূর্ত হোক আলোয় ভরা।"</p><div class="na">— আন্তরিক শুভেচ্ছায়</div></div>
+      <div class="note-c"><span class="ne">🤲</span><p class="nt">"আল্লাহ আপনার জীবনে অসংখ্য বরকত দিন — আপনার হাসি যেন কখনো না মেলায়।"</p><div class="na">— দোয়া রইল</div></div>
+      <div class="note-c"><span class="ne">🌹</span><p class="nt">"সালামি শুধু টাকা নয় — এর সাথে রয়েছে হৃদয়ের উষ্ণ আলিঙ্গন ও আশীর্বাদ।"</p><div class="na">— আপনার জন্য</div></div>
+      <div class="note-c"><span class="ne">⭐</span><p class="nt">"আপনি যেদিকে তাকান সেদিকে সাফল্য আসুক — ঈদের এই দিনে এটাই একমাত্র চাওয়া।"</p><div class="na">— শুভকামনায়</div></div>
+      <div class="note-c"><span class="ne">🎊</span><p class="nt">"ঈদ মানে আনন্দ, ঈদ মানে ভাগাভাগি — এই মুহূর্ত আপনার সাথে ভাগ করতে পেরে খুশি।"</p><div class="na">— ভালোবাসায়</div></div>
+      <div class="note-c"><span class="ne">💛</span><p class="nt">"আপনি যা চান তাই পান, যেখানে যান সুখ ও শান্তি পান — এই ঈদে এটাই কামনা।"</p><div class="na">— প্রার্থনায়</div></div>
+      <div class="note-c"><span class="ne">🦋</span><p class="nt">"জীবনটা আপনার জন্য ফুলের মতো সুন্দর হোক — সালামিটা রইলো মিষ্টি স্মৃতি হয়ে।"</p><div class="na">— আন্তরিকভাবে</div></div>
+      <div class="note-c"><span class="ne">🌟</span><p class="nt">"ঈদের নতুন জামার মতো জীবনেও প্রতিদিন হোক তাজা সূচনা — এগিয়ে যান নির্ভয়ে।"</p><div class="na">— মনের গভীর থেকে</div></div>
+      <div class="note-c"><span class="ne">🎁</span><p class="nt">"ছোট্ট এই সালামিতে রয়েছে অনেক বড় ভালোবাসা — গ্রহণ করুন মনের আনন্দে।"</p><div class="na">— উপহার রইল</div></div>
+      <div class="note-c"><span class="ne">🕌</span><p class="nt">"এই পবিত্র ঈদুল ফিতরে আপনার ও পরিবারের জন্য রইলো হৃদয়ের গভীর দোয়া।"</p><div class="na">— ঈদ মোবারক</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ AMOUNTS ══ -->
+<section class="sec amt-sec">
+  <div class="wrap">
+    <p class="s-eye reveal">সুপারিশকৃত পরিমাণ</p>
+    <h2 class="s-ttl reveal">কত সালামি <em>পাঠাবেন?</em></h2>
+    <div class="amt-grid">
+      <div class="amt-btn reveal" onclick="pickAmt(this,100)">
+        <div class="av">৳১০০</div><div class="al">মিষ্টি সালামি 🍬</div>
+      </div>
+      <div class="amt-btn reveal" onclick="pickAmt(this,250)">
+        <div class="av">৳২৫০</div><div class="al">ভালোবাসার সালামি 💗</div>
+      </div>
+      <div class="amt-btn reveal" onclick="pickAmt(this,500)">
+        <div class="amt-pop">⭐ জনপ্রিয়</div>
+        <div class="av">৳৫০০</div><div class="al">সোনার সালামি 🌟</div>
+      </div>
+      <div class="amt-btn reveal" onclick="pickAmt(this,1000)">
+        <div class="av">৳১০০০</div><div class="al">রাজকীয় সালামি 👑</div>
+      </div>
+      <div class="amt-btn reveal" onclick="pickAmt(this,2000)">
+        <div class="av">৳২০০০</div><div class="al">হীরার সালামি 💎</div>
+      </div>
+      <div class="amt-btn reveal" onclick="pickAmt(this,7000)">
+        <div class="av">৳৭০০০</div><div class="al">মহারাজা সালামি 🏆</div>
+      </div>
+    </div>
+    <p style="text-align:center;color:var(--mid);font-size:.87rem;line-height:1.9;">
+      যেকোনো পরিমাণ দিতে পারেন — ছোট হোক বা বড়,<br>প্রতিটি টাকায় আমার মুখে হাসি ফোটে 🤲
+    </p>
+  </div>
+</section>
+
+<!-- ══ PAYMENT ══ -->
+<section class="pay-sec" id="payment">
+  <div class="wrap">
+    <p class="s-eye" style="color:var(--gold-l);">পেমেন্ট পদ্ধতি</p>
+    <h2 class="s-ttl reveal">bKash-এ <em>সালামি পাঠান</em></h2>
+    <div class="pay-grid">
+      <div class="qr-c reveal">
+        <div class="bk-row">
+          <svg class="bk-ico" viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#7C3AED"/><path d="M26 12l-8 8 8 8" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="bk-txt">bKash</span>
+        </div>
+        <div style="background:linear-gradient(135deg,#F5F3FF,#EDE9FE);border:2px dashed rgba(124,58,237,.3);border-radius:1.2rem;padding:2rem 1.5rem;margin-bottom:1.3rem;text-align:center;">
+          <div style="font-size:2.5rem;margin-bottom:.5rem;">💳</div>
+          <div style="font-family:'Josefin Sans',sans-serif;font-size:.65rem;color:#7C3AED;letter-spacing:.2em;text-transform:uppercase;font-weight:700;margin-bottom:.5rem;">bKash নম্বর</div>
+          <div style="font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:900;color:var(--teal);letter-spacing:.1em;">01874496693</div>
+          <div style="font-size:.75rem;color:var(--mid);margin-top:.5rem;">নম্বরটি কপি করুন ও Send Money করুন</div>
+        </div>
+        <div class="num-row">
+          <span class="bk-num" onclick="copyNum()">01874496693</span>
+          <button class="copy-btn" onclick="copyNum()">📋 কপি</button>
+        </div>
+        <div><span class="send-tag">📤 Send Money</span></div>
+        <p class="qr-hint">নম্বরে সরাসরি <strong>Send Money</strong> করুন<br><br>💡 Reference-এ <strong>আপনার নাম</strong> লিখুন —<br>সরাসরি এই পাতায় দেখা যাবে!</p>
+      </div>
+      <div class="pay-info reveal">
+        <h3>মাত্র ৫টি ধাপে<br>সালামি পাঠান 🎉</h3>
+        <ul class="steps">
+          <li class="step"><span class="sn">১</span><span class="st"><strong>bKash অ্যাপ</strong> খুলুন → <strong>Send Money</strong> চাপুন</span></li>
+          <li class="step"><span class="sn">২</span><span class="st">নম্বর লিখুন: <strong>01874496693</strong></span></li>
+          <li class="step"><span class="sn">৩</span><span class="st">পছন্দের <strong>পরিমাণ</strong> লিখুন</span></li>
+          <li class="step"><span class="sn">৪</span><span class="st">Reference-এ <strong>আপনার সুন্দর নামটি</strong> লিখুন ✨</span></li>
+          <li class="step"><span class="sn">৫</span><span class="st">PIN দিয়ে <strong>কনফার্ম</strong> করুন — আপনার নাম এখানে দেখা যাবে! 🎊</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="ft-logo">সালামি <span>উৎসব</span> 💛</div>
+  <p>তৈরি করেছেন <strong>Asif Saiman</strong> — আপনার ভালোবাসার অপেক্ষায় 🌙</p>
+  <p style="margin-top:.5rem;font-size:.72rem;">bKash: <strong>01874496693</strong></p>
+</footer>
+
+<script>
+// ══ CONFIG ══
+const SHEET_URL = "https://script.google.com/macros/s/AKfycbyQC-5vzQWD7ZRuFVQ69NBiEXN0AOxP1ere084k8qXJkVlCIz6P5SWoD_pQQXHb85g3/exec";
+const GOAL = 7000;
+let prevRaised = -1, prevDonors = -1;
+let isFirstLoad = true;
+
+// ══ CURSOR ══
+const curEl = document.getElementById("cur"), curR = document.getElementById("curR");
+let mx=0,my=0,rx=0,ry=0;
+document.addEventListener("mousemove",e=>{mx=e.clientX;my=e.clientY;});
+(function cl(){rx+=(mx-rx)*.12;ry+=(my-ry)*.12;curEl.style.transform=`translate(${mx-6}px,${my-6}px)`;curR.style.transform=`translate(${rx-18}px,${ry-18}px)`;requestAnimationFrame(cl);})();
+
+// ══ STARS ══
+(function(){
+  const c=document.getElementById("bgC"),ctx=c.getContext("2d");
+  const rs=()=>{c.width=innerWidth;c.height=innerHeight;};rs();window.addEventListener("resize",rs);
+  const st=Array.from({length:90},()=>({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*1.3+.3,a:Math.random(),sp:Math.random()*.007+.003}));
+  (function draw(){ctx.clearRect(0,0,c.width,c.height);st.forEach(s=>{s.a+=s.sp;if(s.a>1)s.a=0;ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fillStyle=`rgba(201,150,58,${s.a*.5})`;ctx.fill();});requestAnimationFrame(draw);})();
+})();
+
+// ══ SCROLL REVEAL ══
+const rObs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if(e.isIntersecting){e.target.classList.add("vis");rObs.unobserve(e.target);} });
+}, { threshold: 0.1 });
+document.querySelectorAll(".reveal").forEach(el => rObs.observe(el));
+
+// ══ AMOUNT ══
+function pickAmt(btn, amt) {
+  document.querySelectorAll(".amt-btn").forEach(b => b.classList.remove("active"));
+  btn.classList.add("active");
+  showToast("৳" + amt.toLocaleString('bn') + " সিলেক্ট হয়েছে — bKash-এ পাঠান! 💛");
+}
+
+// ══ COPY ══
+function copyNum() {
+  navigator.clipboard.writeText("01874496693")
+    .then(() => showToast("✓ নম্বর কপি হয়েছে! 01874496693"))
+    .catch(() => showToast("নম্বর: 01874496693"));
+}
+
+// ══ TOAST ══
+function showToast(msg) {
+  const t = document.getElementById("toast");
+  t.textContent = msg; t.classList.add("show");
+  setTimeout(() => t.classList.remove("show"), 3500);
+}
+
+// ══ BENGALI NUMBER FORMAT ══
+function toBengaliNum(n) {
+  const digits = ['০','১','২','৩','৪','৫','৬','৭','৮','৯'];
+  return String(n).replace(/[0-9]/g, d => digits[+d]);
+}
+
+function fmtAmt(n) {
+  const s = Number(n).toLocaleString('en');
+  return '৳' + toBengaliNum(s);
+}
+
+// ══ DONOR AVATAR COLOR ══
+function avatarColor(name) {
+  let h = 0;
+  for (let i = 0; i < name.length; i++) h = name.charCodeAt(i) + ((h << 5) - h);
+  const hue = Math.abs(h) % 360;
+  return `hsl(${hue},55%,38%)`;
+}
+
+// ══ RENDER DONORS ══
+function renderDonors(donors) {
+  const list = document.getElementById("donorsList");
+  const badge = document.getElementById("donorsBadge");
+
+  if (!donors || donors.length === 0) {
+    list.innerHTML = `<div class="d-empty">এখনো কোনো সালামি আসেনি 🌙<br><small>প্রথমজন হোন! bKash করুন এখনই।</small></div>`;
+    badge.textContent = "০ জন";
+    return;
+  }
+
+  badge.textContent = toBengaliNum(donors.length) + " জন";
+
+  // Preserve scroll position if not first load
+  const scrollTop = list.scrollTop;
+
+  list.innerHTML = donors.map(d => {
+    const initial = (d.name || "?").trim().charAt(0).toUpperCase();
+    const color = avatarColor(d.name || "");
+    const dateStr = d.date ? `<div class="d-date">${d.date}</div>` : "";
+    const msgStr = d.message ? `<div class="d-msg">${d.message}</div>` : "";
+    return `
+      <div class="d-row">
+        <div class="d-av" style="background:${color}">${initial}</div>
+        <div class="d-body">
+          <div class="d-name">${d.name || "বেনামী"}</div>
+          ${dateStr}
+          ${msgStr}
+        </div>
+        <div class="d-amt">${fmtAmt(d.amount)}</div>
+      </div>`;
+  }).join('');
+
+  if (!isFirstLoad) list.scrollTop = scrollTop;
+}
+
+// ══ UPDATE STATS ══
+function updateStats(raised, donors) {
+  const pct = Math.min(Math.round((raised / GOAL) * 100), 100);
+
+  // Only animate on first load or changes
+  if (raised !== prevRaised || isFirstLoad) {
+    document.getElementById("statRaised").textContent = fmtAmt(raised);
+    document.getElementById("progRaisedFoot").textContent = fmtAmt(raised);
+    document.getElementById("progPct").textContent = toBengaliNum(pct) + "%";
+    document.getElementById("progFill").style.width = pct + "%";
+    prevRaised = raised;
+  }
+
+  if (donors !== prevDonors || isFirstLoad) {
+    document.getElementById("statDonors").textContent = toBengaliNum(donors);
+    prevDonors = donors;
+  }
+}
+
+// ══ FETCH DATA ══
+async function fetchData() {
+  const dot = document.getElementById("statusDot");
+  const txt = document.getElementById("statusTxt");
+
+  try {
+    const res = await fetch(SHEET_URL + "?t=" + Date.now(), {cache: "no-store"});
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const data = await res.json();
+
+    // Support both {raised, donors:[]} and array format
+    let raised = 0, donorList = [];
+
+    if (Array.isArray(data)) {
+      donorList = data;
+      raised = data.reduce((s, d) => s + (Number(d.amount) || 0), 0);
+    } else {
+      raised = Number(data.raised) || data.total || 0;
+      donorList = data.donors || data.entries || [];
+      if (!raised && donorList.length) {
+        raised = donorList.reduce((s, d) => s + (Number(d.amount) || 0), 0);
+      }
+    }
+
+    updateStats(raised, donorList.length);
+    renderDonors(donorList);
+
+    dot.className = "status-dot ok";
+    const now = new Date();
+    txt.textContent = "সর্বশেষ আপডেট: " + now.toLocaleTimeString('bn-BD');
+
+    if (isFirstLoad) isFirstLoad = false;
+
+  } catch (err) {
+    dot.className = "status-dot err";
+    txt.textContent = "সংযোগ সমস্যা — পুনরায় চেষ্টা হচ্ছে…";
+    console.error("Fetch error:", err);
+
+    if (isFirstLoad) {
+      document.getElementById("donorsList").innerHTML =
+        `<div class="d-empty">তথ্য লোড হচ্ছে না। ইন্টারনেট চেক করুন।<br><small>${err.message}</small></div>`;
+      document.getElementById("statRaised").textContent = "৳…";
+      document.getElementById("statDonors").textContent = "…";
+    }
+  }
+}
+
+// Initial fetch + polling every 30s
+fetchData();
+setInterval(fetchData, 30000);
+</script>
+</body>
+</html>
