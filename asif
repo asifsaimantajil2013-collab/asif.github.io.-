@@ -414,7 +414,7 @@ footer strong{color:var(--gold-l);}
       </div>
       <div class="amt-btn reveal" onclick="pickAmt(this,500)">
         <div class="amt-pop">⭐ জনপ্রিয়</div>
-        <div class="av">৳৫০০</div><div class="al">সোনার সালামি 🌟</div>
+        <div class="av">৳৫০০</div><div class="al"> সালামি From Heart 🌟</div>
       </div>
       <div class="amt-btn reveal" onclick="pickAmt(this,1000)">
         <div class="av">৳১০০০</div><div class="al">রাজকীয় সালামি 👑</div>
